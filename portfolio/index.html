@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Anshu Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <label class="logo">A<span>nshu.</span></label>
+
+      <ul id="menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <div class="menu-btn" id="menu-btn">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="first-section">
+        <div class="left-section">
+          Hi, My name is <span class="spn-section">Anshu</span>
+          <div>And I am a Passionate</div>
+          <span id="element"></span>
+        </div>
+        <div class="right-section">
+          <img src="Assets/devloper.png" alt="Developer Image" />
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2025 Anshu | Designed with ❤️ by <a href="#">Anshu</a></footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+      var typed = new Typed("#element", {
+        strings: [
+          "<i>Web</i> Developer.",
+          "Frontend Designer.",
+          "JavaScript Enthusiast.",
+        ],
+        typeSpeed: 60,
+        backSpeed: 40,
+        loop: true,
+      });
+    </script>̥
+    
+  </body>
+</html>
